@@ -1,0 +1,52 @@
+<html>
+<head>
+  <title>FORMULARIO</title>
+</head>
+<body background="montaña.jpg" style="background-size: cover; background-position: center; background-repeat: no-repeat; margin: 0; font-family: Arial, sans-serif;">
+
+  <div style="background:#e0c086; border-radius:15px; max-width:400px; width:90%; padding:30px 20px; color:#333; margin: 50px auto; box-shadow: 0 0 15px rgba(0,0,0,0.3);">
+    <h2 style="font-weight:600; color:#4a90e2; margin-bottom:25px; text-align:center; font-family:cursive;">Formulario de Proyecto</h2>
+
+    <form method="post">
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Fecha de Producción</p>
+      <input type="date" name="fecha" required 
+             style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:20px;"/>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Cantidad de Ladrillos</p>
+      <input type="number" name="cantidad" min="0" required 
+             style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:20px;"/>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Tipo de Plástico</p>
+      <select name="tipo" required 
+              style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:20px;">
+        <option value="" disabled selected>Selecciona un tipo</option>
+        <option value="PET">PET</option>
+        <option value="HDPE">HDPE</option>
+        <option value="Polipropileno">Polipropileno</option>
+      </select>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Peso del Plástico (kg)</p>
+      <input type="number" name="peso" min="0" step="0.01" required 
+             style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:20px;"/>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Color del Ladrillo</p>
+      <input type="color" name="color" value="#ff0000" required 
+             style="width:100%; height:40px; border-radius:8px; border:1.8px solid #ddd; margin-bottom:20px;"/>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Responsable</p>
+      <input type="text" name="responsable" required placeholder="Nombre o grupo encargado"
+             style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:20px;"/>
+
+      <p style="font-weight:600; margin-bottom:8px; color:#555;">Costo Aproximado ($)</p>
+      <input type="number" name="costo" min="0" step="0.01" required placeholder="Ej: 150.50"
+             style="width:100%; padding:10px 12px; border-radius:8px; border:1.8px solid #ddd; font-size:15px; margin-bottom:30px;"/>
+
+      <input type="submit" value="ENVIAR" 
+             style="width:100%; padding:14px 0; background:#4ae2bc; border:none; border-radius:12px; color:#fff; font-weight:700; font-size:16px; cursor:pointer; box-shadow:0 6px 12px rgba(74,144,226,0.4);"/>
+
+    </form>
+  </div>
+
+</body>
+</html>
